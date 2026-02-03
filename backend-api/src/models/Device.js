@@ -7,10 +7,15 @@ const deviceSchema = new mongoose.Schema(
     deviceId: { type: String, unique: true },
 
     location: String,
-    sensors: [String],
-    status: { type: String, default: "ACTIVE" },
 
-    lastSeen: Date,
+    sensors: [String],
+
+    status: {
+      type: String,
+      default: "ACTIVE"
+    },
+
+    lastSeen: Date
   },
   { timestamps: true }
 );

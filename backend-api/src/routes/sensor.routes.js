@@ -3,7 +3,7 @@
 import express from "express";
 import {
   ingestSensorData,
-  last24Hours,
+  last24Hours
 } from "../controllers/sensor.controller.js";
 
 const router = express.Router();

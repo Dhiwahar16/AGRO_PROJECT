@@ -2,24 +2,23 @@
 
 import mongoose from "mongoose";
 
-const sensorSchema = new mongoose.Schema(
-  {
-    deviceId: { type: String, required: true, index: true },
-
-    temperature: Number,
-    humidity: Number,
-    soilMoisture: Number,
-    waterPH: Number,
-    climate: String,
-
-    timestamp: {
-      type: Date,
-      default: Date.now,
-      index: true,
-    },
+const sensorSchema = new mongoose.Schema({
+  deviceId: {
+    type: String,
+    required: true
   },
-  { versionKey: false }
-);
+
+  temperature: Number,
+  humidity: Number,
+  soilMoisture: Number,
+  waterPH: Number,
+  climate: String,
+
+  timestamp: {
+    type: Date,
+    default: Date.now
+  }
+});
 
 sensorSchema.index({ deviceId: 1, timestamp: -1 });
 

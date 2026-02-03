@@ -6,14 +6,23 @@ const notificationSchema = new mongoose.Schema(
   {
     userId: String,
 
-    intervalHours: Number,
+    deviceId: {
+      type: String,
+      required: true
+    },
+
+    intervalHours: {
+      type: Number,
+      default: 24
+    },
 
     thresholds: {
       temperature: Number,
       soilMoisture: Number,
+      humidity: Number
     },
 
-    lastSent: Date,
+    lastSent: Date
   },
   { timestamps: true }
 );

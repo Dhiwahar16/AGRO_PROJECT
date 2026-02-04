@@ -1,0 +1,67 @@
+
+
+
+# ========================
+# Node dependencies
+# ========================
+**/node_modules/
+
+# ========================
+# Env files
+# ========================
+**/.env
+**/.env.local
+**/.env.production
+**/.env.development
+
+# ========================
+# Logs
+# ========================
+logs/
+**/logs/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ========================
+# Upload folders
+# ========================
+backend-api/uploads/
+
+# ========================
+# Frontend builds
+# ========================
+frontend-web/build/
+frontend-web/dist/
+
+# ========================
+# Server builds
+# ========================
+backend-api/dist/
+
+# ========================
+# ML outputs / caches
+# ========================
+ml-services/**/__pycache__/
+ml-services/**/*.pkl
+ml-services/**/*.model
+
+# ========================
+# Infra / temp
+# ========================
+tmp/
+.cache/
+
+# ========================
+# OS + Editors
+# ========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# ========================
+# Coverage
+# ========================
+coverage/

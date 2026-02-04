@@ -41,7 +41,7 @@ export const startNotificationJob = () => {
         let trigger = false;
 
         const { thresholds } = config;
-
+        // thresolds triggers need to be updated for future use cases
         if (
           thresholds?.temperature !== undefined &&
           latestReading.temperature > thresholds.temperature

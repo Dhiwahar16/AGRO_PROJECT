@@ -1,0 +1,15 @@
+.services {
+  max-width: 800px;
+}
+
+.services ul {
+  padding-left: 20px;
+}
+
+.services li {
+  margin-bottom: 6px;
+}
+
+.services h3 {
+  margin-top: 20px;
+}

@@ -1,0 +1,11 @@
+.layout {
+  display: flex;
+}
+
+.layout-main {
+  flex: 1;
+}
+
+.layout-content {
+  padding: 30px;
+}
